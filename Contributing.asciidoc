@@ -29,8 +29,11 @@ npm install
 
 == Project structure
 
+This list is non-exhaustive:
+
 [none]
 * 📁 */*
+** 📁 *src/* -- source files.
 ** 📁 *docker/* -- files related to the publishable Docker image.
 ** 📁 *mock-server/* -- mock target server useful for testing and development.
 +
@@ -40,7 +43,8 @@ The mock will take the example objects from a given OpenAPI document to generate
     *** 📄 *02.integration.test.ts/* -- tests validation of requests/responses with different configurations against mock servers.
     *** 📁 *docker/* -- contains a Docker setup in which tests can be run.
     *** 📁 *schemas/* -- OpenAPI documents (valid and invalid) used in tests
-    *** 📁 *test_data/* -- contains tests for files in _schemas/_. These tests are run as part of the integration tests (_02.integration.test.ts_)
+    *** 📁 *test_data/* -- contains tests for files in _schemas/_. These tests are run as part of the integration tests (_02.integration.test.ts_).
         **** 📄 test-requests.ts -- contains tests covering requests.
         **** 📄 test-target-servers.ts -- contains tests covering invalid responses where a validation error is expected. Coverage for valid responses is done during the invariance tests from _02.integration.test.ts_.
-** 📁 *types* -- custom TypeScript types
+** 📁 *types/* -- custom TypeScript types
+** 📁 *docs/* -- documentation resources.
