@@ -1,0 +1,46 @@
+NOTE: This page describes how developers who wish to contribute to openapi-cop can set up the project quickly on their local machine.
+
+NOTE: Make sure you have also checked the https://github.com/EXXETA/openapi-cop/blob/master/CONTRIBUTING.md[contributing guidelines] before you keep on reading.
+
+== Setup requirements
+
+* Git
+* Bash
+* Node.js 10 or 12
+* Docker &ge; 20.10
+* (Optional) nvm
+
+== Setup
+
+First, clone the repository
+
+[source]
+git clone https://github.com/EXXETA/openapi-cop
+
+If you are using NVM, switch to the suggested Node.js version (taken from the .nvmrc file)
+
+[source]
+nvm use
+
+Install the dependencies
+
+[source]
+npm install
+
+== Project structure
+
+[none]
+* 📁 */*
+** 📁 *docker/* -- files related to the publishable Docker image.
+** 📁 *mock-server/* -- mock target server useful for testing and development.
++
+The mock will take the example objects from a given OpenAPI document to generate responses. You can feed it with a different OpenAPI document than openapi-cop to test validation of responses.
+** 📁 *test/*
+    *** 📄 *01.unit.test.ts/* -- tests ability to read valid OpenAPI files.
+    *** 📄 *02.integration.test.ts/* -- tests validation of requests/responses with different configurations against mock servers.
+    *** 📁 *docker/* -- contains a Docker setup in which tests can be run.
+    *** 📁 *schemas/* -- OpenAPI documents (valid and invalid) used in tests
+    *** 📁 *test_data/* -- contains tests for files in _schemas/_. These tests are run as part of the integration tests (_02.integration.test.ts_)
+        **** 📄 test-requests.ts -- contains tests covering requests.
+        **** 📄 test-target-servers.ts -- contains tests covering invalid responses where a validation error is expected. Coverage for valid responses is done during the invariance tests from _02.integration.test.ts_.
+** 📁 *types* -- custom TypeScript types

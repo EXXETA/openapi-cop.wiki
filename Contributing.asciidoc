@@ -1,5 +1,0 @@
-NOTE: This page describes how developers who wish to contribute to openapi-cop can set up the project quickly on their local machine.
-
-NOTE: Make sure you have also checked the [contributing guidelines](https://github.com/EXXETA/openapi-cop/blob/master/CONTRIBUTING.md) before you keep on reading.
-
-_PLACEHOLDER: Helpful content soon to be found here_
