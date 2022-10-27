@@ -36,15 +36,15 @@ This list is non-exhaustive:
 * 📁 *docker/* -- files related to the publishable Docker image.
 * 📁 *mock-server/* -- mock target server useful for testing and development.
 +
-The mock will take the example objects from a given OpenAPI document to generate responses. You can feed it with a different OpenAPI document than openapi-cop to test validation of responses.
+The mock will take the example objects from a given OpenAPI document to generate responses.
+You can feed it with a different OpenAPI document than openapi-cop to test validation of responses.
 * 📁 *test/*
-    ** 📄 *01.unit.test.ts/* -- tests ability to read valid OpenAPI files.
-    ** 📄 *02.integration.test.ts/* -- tests validation of requests/responses with different configurations against mock servers.
-    ** 📁 *schemas/* -- OpenAPI documents used in tests
-    ** 📁 *test-requests/* and *test-responses/* -- contains test data covering requests/responses relative to files from _schemas/_. Tests in _02.integration.test.ts_ will use this data.
-    ** 📁 *docker/* -- contains a Docker setup in which tests can be run.
-* 📁 *types/* -- custom TypeScript types
-* 📁 *docs/* -- documentation resources.
+** 📄 *01.unit.test.ts/* -- tests ability to read valid OpenAPI files.
+** 📄 *02.integration.test.ts/* -- tests validation of requests/responses with different configurations against mock servers.
+** 📁 *schemas/* -- OpenAPI documents used in tests ** 📁 *test-requests/* and *test-responses/* -- contains test data covering requests/responses relative to files from _schemas/_.
+Tests in _02.integration.test.ts_ will use this data.
+** 📁 *docker/* -- contains a Docker setup in which tests can be run.
+* 📁 *types/* -- custom TypeScript types * 📁 *docs/* -- documentation resources.
 
 == Writing tests
 
