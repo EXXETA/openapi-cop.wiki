@@ -1,6 +1,6 @@
 NOTE: This page describes how developers who wish to contribute to openapi-cop can set up the project quickly on their local machine.
 
-NOTE: Make sure you have also checked the https://github.com/EXXETA/openapi-cop/blob/master/CONTRIBUTING.md[contributing guidelines] before you keep on reading.
+NOTE: Make sure you have also checked the https://github.com/EXXETA/openapi-cop/blob/main/CONTRIBUTING.md[contributing guidelines] before you keep on reading.
 
 == Setup requirements
 
@@ -48,4 +48,4 @@ Tests in _02.integration.test.ts_ will use this data.
 
 == Writing tests
 
-See the guide found in https://github.com/EXXETA/openapi-cop/blob/master/test/README.md[Tests].
+See the guide found in https://github.com/EXXETA/openapi-cop/blob/main/test/README.md[Tests].
